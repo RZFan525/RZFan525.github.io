@@ -195,12 +195,11 @@ h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
 <section class="about">
 <h2 id="About">About</h2>
 <p>I am a second-year PhD student in <a href="https://www.cics.umass.edu/" target="_blank">Manning College of Information & Computer Sciences</a>, <a href="https://www.umass.edu/" target="_blank">University of Massachusetts Amherst</a>, advised by <a href="https://groups.cs.umass.edu/zamani/" target="_blank">Prof.&nbsp;Hamed&nbsp;Zamani</a>. Before that, I was a research assistant at <a href="https://plms.ai/index.html" target="_blank">Generative AI Research Lab (GAIR)</a> to explore Generative AI, fortunately working with <a href="https://scholar.google.com/citations?user=oIz_CYEAAAAJ&hl=en" target="_blank">Prof.&nbsp;Pengfei&nbsp;Liu</a>. I received the M.S. degree in Computer Technology at <a href="https://english.ucas.ac.cn/" target="_blank">University of Chinese Academy of Sciences</a> supervised by <a href="https://scholar.google.com/citations?user=nD0I3PUAAAAJ&hl=en&oi=ao" target="_blank">Prof.&nbsp;Jiafeng&nbsp;Guo</a> in 2024 and the B.E. degree in computer science and technology from <a href="https://www.shmtu.edu.cn/" target="_blank">Shanghai Maritime University</a> in 2021.</p>
-<p class="interests-lead"><b>Research Interests:</b> My primary research interests include natural language processing, large language models, and machine learning. Specifically, my current research focuses on:</p>
+<p class="interests-lead"><b>Research Interests:</b> My research centers on large foundation models and agents:</p>
 <ul class="interests">
-  <li><b><span class="nowrap">LLM Pre-training</span>, <span class="nowrap">Post-training</span>, and Evaluation</b>: building training data at scale and auditing how reliably models are evaluated.</li>
-  <li><b>Data Science and Engineering</b>: scalable pipelines for constructing, cleaning, and reformatting training and evaluation data, and how data quality shapes model behavior.</li>
-  <li><b>Coding Agents</b>: harness design, context management, and training for <span class="nowrap">long-horizon</span> <span class="nowrap">software-engineering</span> agents.</li>
-  <li><b>LLM for Science (Especially Mathematics)</b>: reasoning data and benchmarks for scientific and mathematical problem solving.</li>
+  <li><b>Training.</b> What new learning signals can still improve frontier models, and how do we turn them into scalable training recipes? I build scalable pipelines that construct high-quality training data from scratch <span class="cites">[<a href="https://huggingface.co/MegaScience" target="_blank" rel="noopener">MegaScience</a>]</span> and reformat existing post-training data to improve its quality <span class="cites">[<a href="https://arxiv.org/abs/2402.12219" target="_blank" rel="noopener">ReAlign</a>]</span>.</li>
+  <li><b>Evaluation.</b> How do we close the gap between benchmark results and real-world performance? I train reliable generative judges <span class="cites">[<a href="https://arxiv.org/abs/2310.05470" target="_blank" rel="noopener">Auto-J</a>]</span>, mitigate benchmark leakage and contamination <span class="cites">[<a href="https://arxiv.org/abs/2404.18824" target="_blank" rel="noopener">BenBench</a>, <a href="https://arxiv.org/abs/2407.21530" target="_blank" rel="noopener">CONDA</a>]</span>, and build frontier benchmarks for multi-discipline reasoning <span class="cites">[<a href="https://arxiv.org/abs/2406.12753" target="_blank" rel="noopener">OlympicArena</a>]</span> and real-world agents <span class="cites">[<a href="https://agents-last-exam.org" target="_blank" rel="noopener">ALE</a>]</span>.</li>
+  <li><b>Agentic Application.</b> How do we put frontier models to work in real-world settings? I study harness design for coding agents <span class="cites">[<a href="https://arxiv.org/abs/2609.20804" target="_blank" rel="noopener">Harness Design</a>]</span>, build retrieval-augmented search agents <span class="cites">[<a href="https://arxiv.org/abs/2312.10466" target="_blank" rel="noopener">RIGHT</a>]</span>, and train computer-use agents from human cognition trajectories <span class="cites">[<a href="https://arxiv.org/abs/2412.17589" target="_blank" rel="noopener">PC Agent</a>]</span>.</li>
 </ul>
 <p>I am happy to collaborate and/or answer questions about my research. If you are interested in research collaboration or have any inquiries about my experience, please send me an email.</p>
 </section>
@@ -423,6 +422,36 @@ Coding harnesses shape how autonomous coding agents translate model capabilities
   year={2026},
   journal={arXiv preprint arXiv:2609.20804},
   url={https://arxiv.org/abs/2609.20804}
+}</pre>
+  </div>
+</li>
+<li>
+  <div class="pub-title">Agents' Last Exam</div>
+  <div class="pub-authors"><span class="nowrap">ALE Team</span></div>
+  <div class="pub-meta"><span class="venue">NeurIPS 2026 Evaluations &amp; Datasets Track</span> <a class="venue venue-hl" href="https://openai.com/index/gpt-5-6/" target="_blank" rel="noopener">Featured in OpenAI's GPT-5.6 release</a> <span class="venue venue-hl">50+ media coverage</span> <a class="venue venue-hl" href="https://huggingface.co/datasets/agents-last-exam/agents-last-exam" target="_blank" rel="noopener">100k+ downloads in one month</a></div>
+  <div class="pub-links">
+    <a href="https://arxiv.org/abs/2606.05405" target="_blank">PDF</a>
+    <a href="javascript:toggleBibtex(&#39;ALE_abs&#39;)" target="_self">Abstract</a>
+    <a href="javascript:toggleBibtex(&#39;ALE_bib&#39;)" target="_self">Bib</a>
+    <a href="https://agents-last-exam.org" target="_blank">Page</a>
+    <a href="https://agents-last-exam.org/leaderboard" target="_blank">Leaderboard</a>
+    <a href="https://github.com/rdi-berkeley/agents-last-exam" target="_blank">Code</a>
+    <a href="https://huggingface.co/datasets/agents-last-exam/agents-last-exam" target="_blank">HuggingFace (Datasets)</a>
+    <a href="https://x.com/_akhaliq/status/2065274593946853845" target="_blank">Featured by AK</a>
+  </div>
+  <div class="pub-badges">
+    <a href="https://github.com/rdi-berkeley/agents-last-exam" target="_blank" rel="noopener"><img alt="GitHub stars: Agents' Last Exam" src="https://img.shields.io/github/stars/rdi-berkeley/agents-last-exam?label=agents-last-exam&amp;style=flat&amp;labelColor=eef2f9&amp;color=224b8d&amp;logo=github&amp;logoColor=224b8d"></a>
+  </div>
+  <div id="ALE_abs" class="blockcontent" style="DISPLAY: none">
+  <p>Recent AI systems have achieved strong results on a wide range of benchmarks, yet these gains have not translated into economically meaningful deployment across many professional domains. We argue that this gap is largely an evaluation problem: widely used benchmarks lack sustained performance measurement on real and economically valuable workflows. This paper introduces Agents' Last Exam (ALE), a benchmark designed to evaluate AI agents on long horizon, economically valuable, real world tasks with verifiable outcomes. Developed in collaboration with 250+ industry experts, ALE covers non-physical industries defined with reference to O*NET / SOC 2018 (the U.S. federal occupational taxonomy). It is organized around a task taxonomy with 55 sub fields grouped into 13 industry clusters covering 1K+ tasks. Current results show that the hardest tier remains far from saturated: across mainstream harness and backbone configurations, the average full pass rate is below 1%. ALE is designed as a living benchmark: its task pool grows continuously as new workflows and industries are onboarded. More broadly, ALE is intended not merely as another leaderboard, but as an instrument for closing the gap between benchmark success and GDP relevant impact.</p>
+  </div>
+  <div id="ALE_bib" class="blockcontent" style="DISPLAY: none">
+  <pre>@inproceedings{aleteam2026agents,
+  title={Agents' Last Exam},
+  author={{ALE Team}},
+  booktitle={Advances in Neural Information Processing Systems (NeurIPS), Evaluations and Datasets Track},
+  year={2026},
+  url={https://arxiv.org/abs/2606.05405}
 }</pre>
   </div>
 </li>

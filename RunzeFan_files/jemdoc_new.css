@@ -208,16 +208,16 @@ body {
 .pub-title { color: var(--link); font-weight: 600; }
 .pub-authors { margin-top: 1px; color: var(--text-muted); }
 .pub-authors b { color: var(--text); }
-.pub-meta { margin: 3px 0 2px; }
+.pub-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; margin: 3px 0 2px; }
 .venue {
   display: inline-block;
-  font-size: 12.5px;
+  font-size: 12px;
   font-weight: 600;
   line-height: 1.7;
   color: var(--link);
   background: var(--accent-bg);
   border-radius: 4px;
-  padding: 1px 8px;
+  padding: 1px 7px;
 }
 .venue-hl { color: var(--hl-text); background: var(--hl-bg); }
 .pub-links { font-size: 15px; margin-top: 3px; }
@@ -299,6 +299,9 @@ h1, h2, li,
 .interests { padding-left: 1.3em; margin: 0 0 14px; }
 .interests li { margin-bottom: 5px; text-wrap: pretty; }   /* fill the first line; only avoid a lone last word */
 .interests b { color: var(--text-strong); font-weight: 600; }
+.cites { font-size: 15px; color: var(--text-muted); white-space: nowrap; }
+.about .cites a { color: var(--link); text-decoration: none; }
+.about .cites a:hover { text-decoration: underline; text-decoration-color: var(--link); }
 
 /* ---- "CV" in the hero icon row, sized to match the icons ---- */
 .hero-links .hero-cv {
